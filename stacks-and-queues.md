@@ -10,8 +10,7 @@
 
 ### Peek - When you Peek you will view the Top node in the stack. If the stack is empty, and you don’t Peek, you will receive a NullReferenceException if you attempt to Pop.
 
-Stacks are first in last out 
-stacks are last in first out
+## Stacks are first in last out and last in first out
 
 # queues
 
@@ -27,5 +26,4 @@ stacks are last in first out
 
 ### Peek - When you Peek you will view the Top node in the stack. If the stack is empty, and you don’t Peek, you will receive a NullReferenceException.
 
-Queues are first in first out
-queues are last in last out
+## Queues are first in first out and last in last out
