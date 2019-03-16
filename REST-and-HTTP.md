@@ -7,21 +7,30 @@ HTTP allows for communication between a variety of hosts and clients, and suppor
 ExpressJS provides a simple API for doing just that. We won't cover the details of the API. Instead, we will provide links to the detailed documentation on ExpressJS guides. The methods in the API are self-explanatory in most cases. A sampling of the request-related API is below:
 
 req.body: get the request body.
+
 req.query: get the query fragment of the URL.
+
 req.originalUrl
+
 req.host: reads the Host header field.
+
 req.accepts: reads the acceptable MIME-types on the client side.
+
 req.get OR req.header: read any header field passed as argument.
 
 On the way out to the client, ExpressJS provides the following response API:
 
 res.status: set an explicit status code.
-res.set: set a specific response header.
-res.send: send HTML, JSON or an octet-stream.
-res.sendFile: transfer a file to the client.
-res.render: render an express view template.
-res.redirect: redirect to a different route. Express automatically adds the default redirection code of 302.
 
+res.set: set a specific response header.
+
+res.send: send HTML, JSON or an octet-stream.
+
+res.sendFile: transfer a file to the client.
+
+res.render: render an express view template.
+
+res.redirect: redirect to a different route. Express automatically adds the default redirection code of 302.
 
 ## REST
 
